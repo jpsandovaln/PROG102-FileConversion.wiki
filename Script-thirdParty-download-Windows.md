@@ -1,5 +1,5 @@
 Power Shell
-
+WIP
 ```
 wget https://ffmpeg.zeranoe.com/builds/win64/static/ffmpeg-20200831-4a11a6f-win64-static.zip
 Expand-Archive ffmpeg-20200831-4a11a6f-win64-static.zip -DestinationPath thirdParty/
